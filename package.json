@@ -1,0 +1,20 @@
+{
+  "name": "consorcio-temponi-robo",
+  "version": "1.0.0",
+  "description": "Robo do WhatsApp do Consorcio Temponi",
+  "main": "robo.mjs",
+  "scripts": {
+    "start": "node robo.mjs"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.3",
+    "firebase": "^13.5.1",
+    "pino": "^10.4.0"
+  },
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  }
+}
